@@ -1,0 +1,22 @@
+{
+  "test_pairs": 7655,
+  "test_lines": 166,
+  "tested_compounds": 48,
+  "primary_sites_in_fit": 23,
+  "fit_pairs": 30271,
+  "shrinkage_pseudo_lines": 10,
+  "fallback_pairs_for_missing_or_unseen_site": 0,
+  "selected_expression_model": "extra_trees",
+  "rmse_tissue_minus_expression": 0.11752482437839018,
+  "fraction_mse_reduction_vs_tissue": 0.12268101737264381,
+  "bootstrap": {
+    "replicates": 4000,
+    "unit": "cell line",
+    "seed": 3156,
+    "contrast": "tissue-only RMSE minus selected expression model RMSE",
+    "percentile_95": [
+      0.0758461054035031,
+      0.16241671339776584
+    ]
+  }
+}

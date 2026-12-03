@@ -1,0 +1,43 @@
+{
+  "seed": 3156,
+  "selected_model": "extra_trees",
+  "selected_parameters": {
+    "ridge": 256,
+    "extra_trees": 2
+  },
+  "matched_pairs": 314464,
+  "matched_cell_lines": 823,
+  "matched_compounds": 481,
+  "input_genes": 18541,
+  "selected_compounds": 48,
+  "panel_pairs": 37926,
+  "panel_cell_lines": 822,
+  "paired_rows_by_split": {
+    "train": 22691,
+    "test": 7655,
+    "validation": 7580
+  },
+  "eligible_lines_by_split": {
+    "train": 493,
+    "test": 166,
+    "validation": 164
+  },
+  "panel_lines_by_split": {
+    "test": 166,
+    "train": 492,
+    "validation": 164
+  },
+  "variable_genes_maximum": 1000,
+  "genes_per_model": 64,
+  "trees_per_forest": 80,
+  "bootstrap": {
+    "replicates": 4000,
+    "unit": "cell line",
+    "seed": 3156,
+    "contrast": "baseline RMSE minus selected model RMSE, fixed test predictions",
+    "percentile_95": [
+      0.32298656751219995,
+      0.4892371343221611
+    ]
+  }
+}
